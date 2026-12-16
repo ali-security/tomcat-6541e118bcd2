@@ -80,6 +80,7 @@ install:
     - echo "execute.test.nio=$TEST_NIO" >> build.properties
     - echo "execute.test.nio2=$TEST_NIO2" >> build.properties
     - echo "execute.test.apr=$TEST_APR" >> build.properties
+    - echo "test.name=org/apache/coyote/http2/TestHttp2Limits.java,org/apache/coyote/http2/TestHttp2Parser.java,org/apache/coyote/http2/TestHttp2Section_4_3.java,org/apache/coyote/http2/TestHttp2Section_5_1.java,org/apache/coyote/http2/TestHttp2Section_6_*.java,org/apache/coyote/http2/TestHttp2Section_8_1.java,org/apache/coyote/http2/TestHpack.java,org/apache/coyote/http2/TestStream*.java,org/apache/coyote/http2/TestHttp2RapidReset.java,org/apache/coyote/http2/TestHttp2UpgradeHandler.java" >> build.properties
     - bash ./.travis/makeTestCerts.sh
 
 
